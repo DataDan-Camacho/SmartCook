@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>Detalle - SmartCook</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style> body { font-family: 'Poppins', sans-serif; } </style>
+</head>
+<body class="bg-pink-50 min-h-screen flex flex-col">
+    
+    <nav class="bg-pink-500 p-4 shadow-lg sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto">
+            <a href="/dashboard.html" class="inline-flex items-center text-white hover:text-pink-100 transition font-medium group">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 transform group-hover:-translate-x-1 transition" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+                </svg>
+                Volver al Muro
+            </a>
+        </div>
+    </nav>
+
+    <div id="main-container" class="max-w-4xl mx-auto p-6 flex-grow">
+        
+        <div id="loader" class="text-center py-20">
+            <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-pink-500 mx-auto"></div>
+        </div>
+
+        <div id="recipe-content" class="hidden bg-white rounded-2xl shadow-xl overflow-hidden">
+            <img id="recipe-image" src="" class="w-full h-64 md:h-96 object-cover">
+            
+            <div class="p-8">
+                <div class="flex justify-between items-start mb-6 border-b pb-4 gap-4">
+                    <h1 id="recipe-title" class="text-3xl md:text-4xl font-bold text-gray-800"></h1>
+                    
+                    <div id="owner-actions" class="flex-shrink-0"></div> 
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="md:col-span-1 bg-pink-50 p-6 rounded-xl h-fit">
+                        <h2 class="text-lg font-bold text-pink-600 mb-4 flex items-center gap-2">
+                             Ingredientes
+                        </h2>
+                        <ul id="ingredients-list" class="space-y-3 text-gray-700 text-sm"></ul>
+                    </div>
+                    
+                    <div class="md:col-span-2">
+                        <h2 class="text-lg font-bold text-pink-600 mb-4 flex items-center gap-2">
+                             Preparación
+                        </h2>
+                        <div id="instructions-text" class="text-gray-700 whitespace-pre-line leading-relaxed text-justify"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-pink-500 mt-12 py-6 text-center text-white text-sm">
+        <p>&copy; 2025 SmartCook - Aplicaciones web</p>
+    </footer>
+
+    <script type="module" src="/src/js/recipe-details.js"></script>
+</body>
+</html>
